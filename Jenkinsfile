@@ -86,7 +86,7 @@ pipeline {
                     -e DATABASE_URI="postgresql://$CAST_DB_LOGIN_USR:$CAST_DB_LOGIN_PSW@cast-db:5432/$DB_CAST_NAME" \
                     $DOCKER_HUB_REPOSITORY_IMAGE:cast-$DOCKER_TAG uvicorn app.main:app --host 0.0.0.0 --port 8000
 
-                docker run -d --name web --network movie-cast-net -p 80:80 $DOCKER_IMAGE_WEB:$DOCKER_TAG_WEB
+                docker run -d --name web --network movie-cast-net -p 88:80 $DOCKER_IMAGE_WEB:$DOCKER_TAG_WEB
                 docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
                 '''
             }
