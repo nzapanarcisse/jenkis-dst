@@ -5,7 +5,7 @@ pipeline {
         KUBE_NAMESPACE_QA = "qa"
         KUBE_NAMESPACE_STAGING = "staging"
         KUBE_NAMESPACE_PROD = "prod"
-        DOCKER_HUB_REPOSITORY_IMAGE = "dos7/movie-cast"
+        DOCKER_HUB_REPOSITORY_IMAGE = "datascientestuser/movie-cast"
         DOCKER_LOGIN = credentials('DOCKER_LOGIN')
         MOVIE_DB_LOGIN = credentials('MOVIE_DB_LOGIN')
         CAST_DB_LOGIN = credentials('CAST_DB_LOGIN')
